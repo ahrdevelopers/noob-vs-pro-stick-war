@@ -1,0 +1,344 @@
+{
+    "c2array": true,
+    "size": [
+        2,
+        55,
+        1
+    ],
+    "data": [
+        [
+            [
+                "Почему я тут оказался?"
+            ],
+            [
+                "Ааа понял! По всей видимости моя очередь проводить инструктаж."
+            ],
+            [
+                "Давай ближе к делу тут все просто начнем с тренировки! "
+            ],
+            [
+                "Это наша статуя, мы её очень любим и если её разрушат то мы проиграем!"
+            ],
+            [
+                "Это наши кристаллы, за них мы можем нанимать новых юнитов."
+            ],
+            [
+                "Давай наймем шахтера который будет добывать нам кристаллы."
+            ],
+            [
+                "Это вражеская статуя, её нужно разрушить чтобы завершить уровень!"
+            ],
+            [
+                "Эта кнопка прячет наших шахтеров за статую."
+            ],
+            [
+                "Эта кнопка отправит наших воинов в атаку на вражескую статую."
+            ],
+            [
+                "Эта кнопка вернет всех юнитов по стандартным местам."
+            ],
+            [
+                "Ты можешь вызвать Зевса который будет некоторое время защищать статую."
+            ],
+            [
+                "а теперь сокруши вражескую статую!"
+            ],
+            [
+                "Уровень"
+            ],
+            [
+                "Кампания"
+            ],
+            [
+                "Тренировка"
+            ],
+            [
+                "Лагерь"
+            ],
+            [
+                "Удержание"
+            ],
+            [
+                "Онлайн"
+            ],
+            [
+                "Рекорд"
+            ],
+            [
+                "секунд"
+            ],
+            [
+                "Рейтинг"
+            ],
+            [
+                "Что бы открыть режим Удержание пройди "
+            ],
+            [
+                "уровней в кампании!"
+            ],
+            [
+                "Улучшить"
+            ],
+            [
+                "Кирка шахтера"
+            ],
+            [
+                "Статуя нубика"
+            ],
+            [
+                "Уровень защитников"
+            ],
+            [
+                "Повышает количество добываемых кристаллов."
+            ],
+            [
+                "Добыча кристаллов"
+            ],
+            [
+                "Повышает прочность вашей статуи."
+            ],
+            [
+                "Прочность статуи"
+            ],
+            [
+                "Повышает урон и здоровье ваших защитников."
+            ],
+            [
+                "Мастерство защитников"
+            ],
+            [
+                "Пауза"
+            ],
+            [
+                "Поражение"
+            ],
+            [
+                "Победа"
+            ],
+            [
+                "Заново"
+            ],
+            [
+                "Меню"
+            ],
+            [
+                "Дальше"
+            ],
+            [
+                "Дальше x3"
+            ],
+            [
+                "Это было круто! А ещё мы заработали 10 алмазов."
+            ],
+            [
+                "Давай улучшим наших шахтеров? Отправляйся в лагерь!"
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ]
+        ],
+        [
+            [
+                "Why am I here?"
+            ],
+            [
+                "Ahh got it! Looks like it's my turn to instruct."
+            ],
+            [
+                "Let's get down to business here, let's just start with training!"
+            ],
+            [
+                "This is our statue, we love it very much and if it is destroyed, we will lose!"
+            ],
+            [
+                "These are our crystals, for them we can hire new units."
+            ],
+            [
+                "Let's hire a miner who will mine crystals for us."
+            ],
+            [
+                "This is an enemy statue, you need to destroy it to complete the level!"
+            ],
+            [
+                "This button hides our miners behind the statue."
+            ],
+            [
+                "This button will send our warriors to attack the enemy statue."
+            ],
+            [
+                "This button will return all units to their standard positions."
+            ],
+            [
+                "You can summon Zeus who will protect the statue for a while."
+            ],
+            [
+                "now crush the enemy statue!"
+            ],
+            [
+                "Level"
+            ],
+            [
+                "Campaign"
+            ],
+            [
+                "Training"
+            ],
+            [
+                "Camp"
+            ],
+            [
+                "Retention"
+            ],
+            [
+                "Online"
+            ],
+            [
+                "Record"
+            ],
+            [
+                "seconds"
+            ],
+            [
+                "Rating"
+            ],
+            [
+                "To open the Hold mode, go through"
+            ],
+            [
+                "levels in the campaign!"
+            ],
+            [
+                "Upgrate"
+            ],
+            [
+                "Miner's pick"
+            ],
+            [
+                "Nubik statue"
+            ],
+            [
+                "Defender Level"
+            ],
+            [
+                "Increases the amount of crystals mined."
+            ],
+            [
+                "Crystal mining"
+            ],
+            [
+                "Increases the durability of your statue."
+            ],
+            [
+                "Statue durability"
+            ],
+            [
+                "Increases the damage and health of your defenders."
+            ],
+            [
+                "Defender Mastery"
+            ],
+            [
+                "Pause"
+            ],
+            [
+                "Defeat"
+            ],
+            [
+                "Victory"
+            ],
+            [
+                "Replay"
+            ],
+            [
+                "Menu"
+            ],
+            [
+                "Next"
+            ],
+            [
+                "Next x3"
+            ],
+            [
+                "It was cool! And we also earned 10 diamonds."
+            ],
+            [
+                "Let's improve our miners? Go to camp!"
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ],
+            [
+                ""
+            ]
+        ]
+    ]
+}
